@@ -7,7 +7,7 @@
 
 2. **Start JSON Server (Backend)**
    
-   npx json-server --watch db.json --port 5000
+   json-server --watch db.json
    
 
 3. **Start React App (Frontend)**
